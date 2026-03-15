@@ -29,5 +29,5 @@ sphinxcontrib-qthelp==1.0.7
 sphinxcontrib-serializinghtml==1.1.10
 stevedore==5.2.0
 tomli==2.0.1
-urllib3==2.2.2
+urllib3==2.6.3
 piccolo_theme
